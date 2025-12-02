@@ -1,0 +1,20 @@
+.ai-tutor-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.tutor-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.tutor-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.tutor-desc {
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+}
